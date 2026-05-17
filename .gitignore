@@ -1,0 +1,27 @@
+# Visual Studio user-specific files
+.vs/
+*.user
+*.suo
+
+# Build outputs
+Debug/
+Release/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+*.obj
+*.exe
+*.ilk
+*.pdb
+*.idb
+*.pch
+*.res
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+*.FileListAbsolute.txt
+
+# Generated resource cache
+*.aps
